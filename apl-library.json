@@ -3,7 +3,7 @@
  "package": "crazydoc",
  "version": "1.0.0",
  "title": "مكتبة crazydoc للغة APL",
- "description": "مكتبة crazydoc للغة APL. كلمات عربية للغة APL تلف حزمة crazydoc.",
+ "description": "قراءة التسلسلات الجينية من ملفات docx منسقة بأسماء عربية: التعليق على السجلات ورسمها.",
  "entry": "crazydoc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
