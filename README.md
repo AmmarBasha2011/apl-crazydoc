@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة crazydoc للغة APL
 
 مكتبة crazydoc للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `crazydoc`.
